@@ -21,8 +21,8 @@ const PAGE = "https://preview.example";
 const nonce = () => Buffer.from(crypto.getRandomValues(new Uint8Array(32))).toString("base64url");
 const instant = { tick: () => new Promise((r) => setImmediate(r)) };
 
-test("three choices are open (pairingScan, duckLevel, conversationsToggle); every decided one stored goes; scenario seeding leaves choices alone", () => {
-  assert.deepEqual(VARIANTS.map((variant) => variant.name), ["pairingScan", "duckLevel", "conversationsToggle"]);
+test("seven choices are open (pairingScan, duckLevel, conversationsToggle and the creature's four); every decided one stored goes; scenario seeding leaves choices alone", () => {
+  assert.deepEqual(VARIANTS.map((variant) => variant.name), ["pairingScan", "duckLevel", "conversationsToggle", "creatureEars", "creatureEyes", "creatureAccessory", "creatureColours"]);
   assert.deepEqual(prunedVariantChoices({ pairingScan: "scanFirst", other: "x" }), { pairingScan: "scanFirst" }, "an open choice is kept");
   assert.deepEqual(prunedVariantChoices({ duckLevel: "slider" }), { duckLevel: "slider" }, "an open choice is kept");
   assert.deepEqual(prunedVariantChoices({ duckLevel: "four" }), {}, "a value the choice no longer offers goes");

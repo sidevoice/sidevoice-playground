@@ -36,6 +36,39 @@ export const VARIANTS = [
     { value: "stage", label: "C · at the stage's top corner, beside the conversation's name" },
     { value: "foot", label: "D · a row at the list's foot, over Settings" },
   ] },
+  // The creatures (sidevoice-web#643): each pick is put on every creature on the page, combined with what it wears, so it
+  // is seen on the real ones (the stage's, the list's faces, the transcript's); "Today's" puts nothing on.
+  { name: "creatureEars", label: "Creature: bunny ears with volume", note: "Every creature on the page wears the pick: the stage's (it moves with the body, perks up with the voice), the list's and the transcript's faces. Today's bunny is there to compare. sidevoice-web#643.", values: [
+    { value: "today", label: "Today's · each creature as its conversation rolls it" },
+    { value: "bunny", label: "Today's bunny ears, on everyone (to compare)" },
+    { value: "bunny-flop", label: "A · flop: tall, one folded over and flopped out" },
+    { value: "bunny-round", label: "B · round: short, wide paddles, splayed" },
+    { value: "bunny-fold", label: "C · fold: tall and cupped, a deep fold down the inner ear" },
+  ] },
+  { name: "creatureEyes", label: "Creature: new eye types", note: "Every creature on the page has the pick (its own iris colour). sidevoice-web#643.", values: [
+    { value: "today", label: "Today's · each creature as its conversation rolls it" },
+    { value: "button", label: "A · button: a glossy bead, a plush toy's" },
+    { value: "slit", label: "B · slit: a cat's pupil, widening with the voice" },
+    { value: "petal", label: "C · petal: a flower round the pupil" },
+    { value: "gem", label: "D · gem: a faceted iris" },
+    { value: "sleepy", label: "E · sleepy: today's iris, lids half down" },
+  ] },
+  { name: "creatureAccessory", label: "Creature: new accessories", note: "Every creature on the page wears the pick in its slot (head, face or eyewear), with whatever else it wears. sidevoice-web#643.", values: [
+    { value: "today", label: "Today's · each creature as its conversation rolls it" },
+    { value: "headset", label: "A · headset with a boom mic (head)" },
+    { value: "daisy-crown", label: "B · daisy crown (head)" },
+    { value: "scarf", label: "C · scarf (face)" },
+    { value: "bow-tie", label: "D · bow tie (face)" },
+    { value: "rosy-cheeks", label: "E · rosy cheeks (face)" },
+    { value: "freckles", label: "F · freckles (face)" },
+    { value: "sunglasses", label: "G · sunglasses (eyewear)" },
+  ] },
+  { name: "creatureColours", label: "Creature: more colours", note: "Every creature on the page takes a body colour of the set (which one, by its conversation, so they differ), an accent in harmony and an iris of the set. sidevoice-web#643.", values: [
+    { value: "today", label: "Today's · the 18-colour palette" },
+    { value: "brand", label: "A · brand: lila, mostaza, plum, bruma" },
+    { value: "soft", label: "B · soft: peach, sage, sky, butter" },
+    { value: "earth", label: "C · earth: terracotta, olive, sand, cocoa" },
+  ] },
 ];
 
 /** What is kept of `choices`: only a value a variant still offers. */
