@@ -74,6 +74,12 @@ export const VARIANTS = [
     { value: "soft", label: "B · soft: peach, sage, sky, butter" },
     { value: "earth", label: "C · earth: terracotta, olive, sand, cocoa" },
   ] },
+  // The creature editor (sidevoice-web#643): a paint-brush in the stage tile's corner opens it, to combine colours, ears, eyes and
+  // accessories (the cards' candidates included) and see the creature live, idle, listening and speaking. Nothing is saved.
+  { name: "creatureEditor", label: "Creature: editor", note: "Off: the stage as today. On: a paint-brush in the stage tile's top-right corner opens a full-screen editor (sections, the creature live, options as tiles, candidates marked NEW), starting from the conversation's creature. Nothing is saved. sidevoice-web#643.", values: [
+    { value: "off", label: "Off · no paint-brush on the stage" },
+    { value: "on", label: "On · paint-brush on the stage opens the editor" },
+  ] },
 ];
 
 /** What is kept of `choices`: only a value a variant still offers. */
