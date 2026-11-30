@@ -30,16 +30,6 @@ export const VARIANTS = [
     { value: "slider", label: "B · slider 0–100 % with its value, default 25 %" },
     { value: "windows", label: "C · Windows-style: Silenciar · 80 % · 50 % · Nada (reductions)" },
   ] },
-  { name: "conversationsToggle", label: "Conversations list: the collapse / expand control", note: "Desktop (900px or wider, or a compact window): collapse the list, then expand it again from the control. F was picked; F1 and F2 iterate on it. A phone has none (its conversations drop from the header). sidevoice-web#645.", values: [
-    { value: "swap", label: "F · panel icon right of the logo; collapsed, it takes the logo's slot" },
-    { value: "mark", label: "F1 · as F open; collapsed, the logo mark turns into the expand icon on hover or focus" },
-    { value: "edge", label: "F2 · round button on the sidebar's border, chevron turning; shows on hover, always when collapsed" },
-  ] },
-  { name: "sidebarBrand", label: "Sidebar: the Sidevoice brand's presence", note: "Desktop: the logo and the wordmark at the conversations list's head; collapsed, the mark at the rail's size. Works with every collapse control. sidevoice-web#645.", values: [
-    { value: "current", label: "Today's · small mark, 17px wordmark" },
-    { value: "large", label: "A · larger mark (28px), 20px semibold wordmark" },
-    { value: "lockup", label: "B · lockup: mark on a soft lilac tile, 20px wordmark, more room" },
-  ] },
   // The creatures (sidevoice-web#643): each pick is put on every creature on the page, combined with what it wears, so it
   // is seen on the real ones (the stage's, the list's faces, the transcript's); "Today's" puts nothing on.
   { name: "creatureEars", label: "Creature: ears (bunny shapes and other families)", note: "Every creature on the page wears the pick: the stage's (it moves with the body, perks up with the voice), the list's and the transcript's faces. Today's bunny is there to compare. sidevoice-web#643.", values: [
