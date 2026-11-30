@@ -35,6 +35,7 @@ export const VARIANTS = [
     { value: "edge", label: "B · a tab on the list's border, half way down" },
     { value: "stage", label: "C · at the stage's top corner, beside the conversation's name" },
     { value: "foot", label: "D · a row at the list's foot, over Settings" },
+    { value: "logo", label: "E · a panel icon in the logo row (right-aligned open, under the logo in the rail), no count on it" },
   ] },
 ];
 
