@@ -30,11 +30,12 @@ export const VARIANTS = [
     { value: "slider", label: "B · slider 0–100 % with its value, default 25 %" },
     { value: "windows", label: "C · Windows-style: Silenciar · 80 % · 50 % · Nada (reductions)" },
   ] },
-  { name: "conversationsToggle", label: "Conversations list: the collapse / expand control", note: "Desktop (900px or wider, or a compact window): collapse the list, then expand it again from the control, in each place. A phone has none (its conversations drop from the header). sidevoice-web#642.", values: [
+  { name: "conversationsToggle", label: "Conversations list: the collapse / expand control", note: "Desktop (900px or wider, or a compact window): collapse the list, then expand it again from the control, in each place. A phone has none (its conversations drop from the header). sidevoice-web#642. Pick E first (the one to try).", values: [
     { value: "head", label: "A · the list's header, with the panel glyph in both states (today's place)" },
     { value: "edge", label: "B · a tab on the list's border, half way down" },
     { value: "stage", label: "C · at the stage's top corner, beside the conversation's name" },
     { value: "foot", label: "D · a row at the list's foot, over Settings" },
+    { value: "logo", label: "E · a panel icon in the logo row (right-aligned open, under the logo in the rail), no count on it" },
   ] },
   // The creatures (sidevoice-web#643): each pick is put on every creature on the page, combined with what it wears, so it
   // is seen on the real ones (the stage's, the list's faces, the transcript's); "Today's" puts nothing on.
