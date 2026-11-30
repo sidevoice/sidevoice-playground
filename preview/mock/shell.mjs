@@ -25,12 +25,12 @@ export const VARIANTS = [
     { value: "scanFirst", label: "C · scan first: the viewfinder in the card" },
     { value: "labelRow", label: "D · Scan pill in the field's label row" },
   ] },
-  { name: "pairDevice", label: "Pair a new device: how the code is shown", note: "Settings > Machines > This computer (scenario \"Desktop app with its local host\", app view), button Pair another device: it shows a branded QR code, the code to type and a countdown. The mock supplies the code. sidevoice-web#656.", values: [
-    { value: "inline", label: "A · inline, in the This computer page (default)" },
+  { name: "pairDevice", label: "Pair a new device: how the code is shown", note: "Settings > This device (scenario \"Desktop app with its local host\", app view), button Pair a new device: it shows a branded QR code, the code to type and a countdown. The mock supplies the code. sidevoice-web#656.", values: [
+    { value: "inline", label: "A · inline, in the This device page (default)" },
     { value: "dialog", label: "B · pop-up dialog" },
     { value: "fullscreen", label: "C · full screen, large QR" },
   ] },
-  { name: "machineAddresses", label: "A machine's addresses: editing the list", note: "Settings > Machines > the NUC (scenario \"Paired machines\", browser view): its addresses, with their state and Add, Edit, Remove, Check. Seeded: the usual one (last that answered), one on the LAN, one gone, one saved unproven. sidevoice-web#657.", values: [
+  { name: "machineAddresses", label: "A machine's addresses: editing the list", note: "Settings > Remote machines > the NUC (scenario \"Paired machines\", browser view): its addresses, with their state and Add, Edit, Remove, Check. Seeded: the usual one (last that answered), one on the LAN, one gone, one saved unproven. sidevoice-web#657.", values: [
     { value: "rows", label: "A · rows, edited in place (default)" },
     { value: "dialog", label: "B · compact list, a dialog per address" },
     { value: "chips", label: "C · chips, one dialog for the whole list" },
