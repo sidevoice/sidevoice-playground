@@ -18,12 +18,22 @@ const VARIANTS_KEY = "sidevoice.variants";
 
 /** @type {{ name: string, label: string, note: string, sheet?: string, values: { value: string, label: string }[] }[]} */
 export const VARIANTS = [
-  { name: "pairingScan", label: "Pairing: scanning the QR code", note: "Where Scan sits on the pairing screen of the mobile app, and how the viewfinder looks. Shown in the phone view (its mock camera: a scan lasts until Cancel). sidevoice-web#466.", values: [
+  { name: "pairingScan", label: "Pairing: scanning the QR code", note: "Where Scan sits on the pairing screen of the mobile app, and how the viewfinder looks. Open the scenario \"First visit\" in the phone view, then Pair a machine (its mock camera: a scan lasts until Cancel; it runs only with a variant picked here). sidevoice-web#655.", values: [
     { value: "current", label: "Today's · button under the field, plain frame" },
     { value: "inField", label: "A · camera inside the code field" },
     { value: "twoWays", label: "B · Scan and Type the code, two equal tiles" },
     { value: "scanFirst", label: "C · scan first: the viewfinder in the card" },
     { value: "labelRow", label: "D · Scan pill in the field's label row" },
+  ] },
+  { name: "pairDevice", label: "Pair a new device: how the code is shown", note: "Settings > Machines > This computer (scenario \"Desktop app with its local host\", app view), button Pair another device: it shows a branded QR code, the code to type and a countdown. The mock supplies the code. sidevoice-web#656.", values: [
+    { value: "inline", label: "A · inline, in the This computer page (default)" },
+    { value: "dialog", label: "B · pop-up dialog" },
+    { value: "fullscreen", label: "C · full screen, large QR" },
+  ] },
+  { name: "machineAddresses", label: "A machine's addresses: editing the list", note: "Settings > Machines > the NUC (scenario \"Paired machines\", browser view): its addresses, with their state and Add, Edit, Remove, Check. Seeded: the usual one (last that answered), one on the LAN, one gone, one saved unproven. sidevoice-web#657.", values: [
+    { value: "rows", label: "A · rows, edited in place (default)" },
+    { value: "dialog", label: "B · compact list, a dialog per address" },
+    { value: "chips", label: "C · chips, one dialog for the whole list" },
   ] },
   { name: "duckLevel", label: "Other apps' media: the level it is lowered to", sheet: "/duck-level", note: "Settings > Call, row \"Other apps' media\": Lower, default 25 %, is the only mode with a level; the control goes with Pause and Do nothing. The web has no such control yet: the design sheet draws the row in Spanish, light and dark, and follows this pick. sidevoice-web#468.", values: [
     { value: "presets", label: "A · 3 presets: Un poco 50 % · Mucho 25 % (default) · Silenciar 0 %" },
