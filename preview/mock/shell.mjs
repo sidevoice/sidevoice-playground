@@ -38,12 +38,23 @@ export const VARIANTS = [
   ] },
   // The creatures (sidevoice-web#643): each pick is put on every creature on the page, combined with what it wears, so it
   // is seen on the real ones (the stage's, the list's faces, the transcript's); "Today's" puts nothing on.
-  { name: "creatureEars", label: "Creature: bunny ears with volume", note: "Every creature on the page wears the pick: the stage's (it moves with the body, perks up with the voice), the list's and the transcript's faces. Today's bunny is there to compare. sidevoice-web#643.", values: [
+  { name: "creatureEars", label: "Creature: ears (bunny shapes and other families)", note: "Every creature on the page wears the pick: the stage's (it moves with the body, perks up with the voice), the list's and the transcript's faces. Today's bunny is there to compare. sidevoice-web#643.", values: [
     { value: "today", label: "Today's · each creature as its conversation rolls it" },
     { value: "bunny", label: "Today's bunny ears, on everyone (to compare)" },
     { value: "bunny-flop", label: "A · flop: tall, one folded over and flopped out" },
     { value: "bunny-round", label: "B · round: short, wide paddles, splayed" },
     { value: "bunny-fold", label: "C · fold: tall and cupped, a deep fold down the inner ear" },
+    { value: "bunny-lop", label: "D · bunny lop: over the top and hanging down the sides" },
+    { value: "bunny-tall", label: "E · bunny tall: long, narrow, straight up" },
+    { value: "bunny-tipped", label: "F · bunny tipped: up, both tips folded out" },
+    { value: "bunny-one-up", label: "G · bunny one up: one straight up, one lopped down" },
+    { value: "bunny-tuft", label: "H · bunny tuft: short and stubby, dark tufted tips" },
+    { value: "fox", label: "I · fox: tall and pointed, dark tips, cream inner" },
+    { value: "lynx", label: "J · lynx: pointed, a strand of fur off each tip" },
+    { value: "elf", label: "K · elf: long and pointed, out from the sides" },
+    { value: "mouse", label: "L · mouse: big round discs" },
+    { value: "teddy", label: "M · teddy: small round ears with a fluffy edge" },
+    { value: "feelers", label: "N · feelers: thin stalks with a bead each, bobbing" },
   ] },
   { name: "creatureEyes", label: "Creature: new eye types", note: "Every creature on the page has the pick (its own iris colour). sidevoice-web#643.", values: [
     { value: "today", label: "Today's · each creature as its conversation rolls it" },
