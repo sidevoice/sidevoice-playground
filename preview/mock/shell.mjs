@@ -30,7 +30,7 @@ export const VARIANTS = [
     { value: "dialog", label: "B · pop-up dialog" },
     { value: "fullscreen", label: "C · full screen, large QR" },
   ] },
-  { name: "machineAddresses", label: "A machine's addresses: editing the list", note: "Settings > Remote machines > the NUC (scenario \"Paired machines\", browser view): its addresses, with their state and Add, Edit, Remove, Check. Seeded: the usual one (last that answered), one on the LAN, one gone, one saved unproven. sidevoice-web#657.", values: [
+  { name: "machineAddresses", label: "A machine's addresses: editing the list", note: "Settings > Machines > the NUC (scenario \"Paired machines\", browser view): its addresses, with their state and Add, Edit, Remove, Check. Seeded: the usual one (last that answered), one on the LAN, one gone, one saved unproven. sidevoice-web#657.", values: [
     { value: "rows", label: "A · rows, edited in place (default)" },
     { value: "dialog", label: "B · compact list, a dialog per address" },
     { value: "chips", label: "C · chips, one dialog for the whole list" },
