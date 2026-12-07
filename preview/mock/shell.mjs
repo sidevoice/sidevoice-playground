@@ -16,7 +16,7 @@ import { cardHost } from "./card-host.mjs";
 // variant and its values, the first being the page's default.
 const VARIANTS_KEY = "sidevoice.variants";
 
-/** @type {{ name: string, label: string, note: string, sheet?: string, values: { value: string, label: string }[] }[]} */
+/** @type {{ name: string, label: string, note: string, values: { value: string, label: string }[] }[]} */
 export const VARIANTS = [
   { name: "pairDevice", label: "Pair a new device: how the code is shown", note: "Settings > This device (scenario \"Desktop app with its local host\", app view), button Pair a new device: it shows a branded QR code, the code to type and a countdown. The mock supplies the code. sidevoice-web#656.", values: [
     { value: "inline", label: "A · inline, in the This device page (default)" },
@@ -27,11 +27,6 @@ export const VARIANTS = [
     { value: "rows", label: "A · rows, edited in place (default)" },
     { value: "dialog", label: "B · compact list, a dialog per address" },
     { value: "chips", label: "C · chips, one dialog for the whole list" },
-  ] },
-  { name: "duckLevel", label: "Other apps' media: the level it is lowered to", sheet: "/duck-level", note: "Settings > Call, row \"Other apps' media\": Lower, default 25 %, is the only mode with a level; the control goes with Pause and Do nothing. The web has no such control yet: the design sheet draws the row in Spanish, light and dark, and follows this pick. sidevoice-web#468.", values: [
-    { value: "presets", label: "A · 3 presets: Un poco 50 % · Mucho 25 % (default) · Silenciar 0 %" },
-    { value: "slider", label: "B · slider 0–100 % with its value, default 25 %" },
-    { value: "windows", label: "C · Windows-style: Silenciar · 80 % · 50 % · Nada (reductions)" },
   ] },
 ];
 
@@ -73,15 +68,6 @@ function drawVariants(body, { forceVoiceError } = {}) {
     note.className = "variant-note";
     note.textContent = variant.note;
     group.append(legend, note);
-    if (variant.sheet) {
-      const link = document.createElement("a");
-      link.className = "variant-sheet";
-      link.href = variant.sheet;
-      link.target = "_blank";
-      link.rel = "noopener";
-      link.textContent = "Open the design sheet";
-      group.append(link);
-    }
     const current = variant.values.some((option) => option.value === picked[variant.name]) ? picked[variant.name] : variant.values[0].value;
     for (const option of variant.values) {
       const label = document.createElement("label");
