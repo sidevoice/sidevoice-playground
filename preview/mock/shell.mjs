@@ -18,13 +18,6 @@ const VARIANTS_KEY = "sidevoice.variants";
 
 /** @type {{ name: string, label: string, note: string, sheet?: string, values: { value: string, label: string }[] }[]} */
 export const VARIANTS = [
-  { name: "pairingScan", label: "Pairing: scanning the QR code", note: "Where Scan sits on the pairing screen of the mobile app, and how the viewfinder looks. Open the scenario \"First visit\" in the phone view, then Pair a machine (its mock camera: a scan lasts until Cancel; it runs only with a variant picked here). sidevoice-web#655.", values: [
-    { value: "current", label: "Today's · button under the field, plain frame" },
-    { value: "inField", label: "A · camera inside the code field" },
-    { value: "twoWays", label: "B · Scan and Type the code, two equal tiles" },
-    { value: "scanFirst", label: "C · scan first: the viewfinder in the card" },
-    { value: "labelRow", label: "D · Scan pill in the field's label row" },
-  ] },
   { name: "pairDevice", label: "Pair a new device: how the code is shown", note: "Settings > This device (scenario \"Desktop app with its local host\", app view), button Pair a new device: it shows a branded QR code, the code to type and a countdown. The mock supplies the code. sidevoice-web#656.", values: [
     { value: "inline", label: "A · inline, in the This device page (default)" },
     { value: "dialog", label: "B · pop-up dialog" },

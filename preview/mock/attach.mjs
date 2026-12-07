@@ -159,7 +159,7 @@ export function mockedWebSocket(win, { world, identities }) {
 }
 
 /** The mobile app's camera for the pairing QR code (`host.codeScanner`, sidevoice-web PairMachine), given to the phone view so
- *  the pairing screen shows Scan and its viewfinder (VARIANTS `pairingScan`). The camera is always allowed and never reads
+ *  the pairing screen shows Scan and its viewfinder. The camera is always allowed and never reads
  *  a code: a scan lasts until Cancel. Behind the page there is no camera, only the frame's ground. The rest of the phone
  *  view stays a phone's browser: the page takes every other member from the browser. */
 export function phoneCamera() {

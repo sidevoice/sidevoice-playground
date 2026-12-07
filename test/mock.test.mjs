@@ -21,9 +21,9 @@ const PAGE = "https://preview.example";
 const nonce = () => Buffer.from(crypto.getRandomValues(new Uint8Array(32))).toString("base64url");
 const instant = { tick: () => new Promise((r) => setImmediate(r)) };
 
-test("four choices are open (pairingScan, pairDevice, machineAddresses, duckLevel); every decided one stored goes; scenario seeding leaves choices alone", () => {
-  assert.deepEqual(VARIANTS.map((variant) => variant.name), ["pairingScan", "pairDevice", "machineAddresses", "duckLevel"]);
-  assert.deepEqual(prunedVariantChoices({ pairingScan: "scanFirst", other: "x" }), { pairingScan: "scanFirst" }, "an open choice is kept");
+test("three choices are open (pairDevice, machineAddresses, duckLevel); every decided one stored goes; scenario seeding leaves choices alone", () => {
+  assert.deepEqual(VARIANTS.map((variant) => variant.name), ["pairDevice", "machineAddresses", "duckLevel"]);
+  assert.deepEqual(prunedVariantChoices({ pairingScan: "scanFirst", other: "x" }), {}, "the decided Scan place (sidevoice-web#655: D) is pruned from a stored choice");
   assert.deepEqual(prunedVariantChoices({ duckLevel: "slider" }), { duckLevel: "slider" }, "an open choice is kept");
   assert.deepEqual(prunedVariantChoices({ duckLevel: "four" }), {}, "a value the choice no longer offers goes");
   assert.deepEqual(prunedVariantChoices({ hardwareLabel: "both", modelSummary: "sheet", modelList: "sized", modelLanguages: "inline" }), {},
