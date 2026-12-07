@@ -98,10 +98,13 @@ export function storedPairing(state, identities, id, now) {
   const identity = identities[id];
   const insecure = machine.insecure === true;
   return {
-    fp: identity.fingerprint, public_key: identity.publicKey, host: machine.host, urls: [insecure ? lanUrl(id) : directUrl(id)],
+    fp: identity.fingerprint, public_key: identity.publicKey, host: machine.host,
+    urls: [insecure ? lanUrl(id) : directUrl(id), ...(machine.addresses ?? [])],
     device_id: identity.deviceId, token: identity.token,
     paired_at: Math.floor(now / 1000) - Math.round((machine.pairedDaysAgo ?? 1) * DAY),
     ...(insecure ? { insecure: true } : {}),
+    ...(machine.lastUrl ? { last_url: machine.lastUrl } : {}),
+    ...(machine.unprovenUrls?.length ? { unproven_urls: machine.unprovenUrls } : {}),
   };
 }
 

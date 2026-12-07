@@ -9,6 +9,8 @@
     "setup": "earlier",
     "machines": {
       "nuc": { "host": "NUC del salón", "reach": "direct", "paired": true, "inUse": true, "pairedDaysAgo": 12,
+        "addresses": ["http://nuc.local:8768", "https://nuc-viejo.machines.sidevoice.example", "https://nuc.example-lan.net:8443"],
+        "lastUrl": "https://nuc.machines.sidevoice.example", "unprovenUrls": ["https://nuc.example-lan.net:8443"],
         "devices": [
           { "id": "nuc-self", "name": "nuc-salon", "kind": "local", "daysAgo": 180, "seenDaysAgo": 0 },
           { "name": "Chrome on Mac", "kind": "code", "daysAgo": 12, "mine": true },
