@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset=".github/assets/readme-header-on-dark.svg" />
-  <img alt="Sidevoice — Give your coding agent a voice. Keep the conversation." src=".github/assets/readme-header.svg" width="750" />
+  <img alt="Sidevoice — Give your AI agent a voice. Keep the conversation." src=".github/assets/readme-header.svg" width="750" />
 </picture>
 
 # sidevoice-playground
